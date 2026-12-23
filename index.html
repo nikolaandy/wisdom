@@ -7,6 +7,14 @@
     <meta name="apple-mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-status-bar-style" content="default" />
     <meta name="apple-mobile-web-app-title" content="Wisdom" />
+    <script>
+      // Tô sẵn màu của bài sẽ hiện đầu tiên, để từ lúc bấm app tới lúc có bài không chớp màu.
+      try {
+        var c = (JSON.parse(localStorage.getItem('wisdom.next')) || {}).color || '#151515'
+        document.documentElement.style.setProperty('--boot', c)
+        document.querySelector('meta[name="theme-color"]').content = c
+      } catch (e) {}
+    </script>
     <link rel="icon" href="/favicon.png" type="image/png" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -14,8 +22,8 @@
     <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
     <title>Wisdom</title>
     <meta name="claude:search" content="Wisdom là ứng dụng lướt dọc toàn màn hình kiểu TikTok, nhưng nội dung là ảnh đời thường và những suy ngẫm, câu hỏi, mục tiêu của chính mình. Người dùng vuốt ngẫu nhiên, đăng bài có ảnh hoặc chỉ có chữ, gắn tag tự đặt và xem lại tất cả dạng lưới. Nền than khi lướt, nền xám ấm khi xem lưới, một màu nhấn vàng." />
-    <script type="module" crossorigin src="/index-WvPiuIy7.js"></script>
-    <link rel="stylesheet" crossorigin href="/index-k-WUlfhm.css">
+    <script type="module" crossorigin src="/index-CIVwYaPO.js"></script>
+    <link rel="stylesheet" crossorigin href="/index-D_2zjPCB.css">
   <link rel="manifest" href="/manifest.webmanifest"></head>
   <body>
     <div id="root"></div>
